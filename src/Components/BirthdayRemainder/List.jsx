@@ -18,7 +18,7 @@ const List = ({ people }) => {
               </div>
             )
           })
-          : <span className="font-semibold text-red-400 text-lg">Data Not Found</span>
+          : <span className="font-semibold text-red-500 text-lg">Data Not Found</span>
       }
     </>
   )
