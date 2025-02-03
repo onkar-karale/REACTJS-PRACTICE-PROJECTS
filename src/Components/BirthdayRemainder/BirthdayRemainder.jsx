@@ -11,7 +11,7 @@ const BirthdayRemainder = () => {
   }
 
   return (
-    <div className="flex flex-col items-center gap-10 my-28">
+    <div className="flex flex-col items-center gap-10">
       <h1 className="text-2xl font-semibold">Birthday Remainder</h1>
       <div className="bg-white text-black p-8 block w-[90vw] lg:w-[30vw] h-auto m-auto">
         <div className={`flex flex-col items-center gap-10 transition-all duration-500 ease-in-out ${people.length > 0 ? "scale-105" : "scale-95"}`}>
