@@ -21,7 +21,7 @@ const BirthdayRemainder = () => {
             <List people={people} />
           </div>
           <button onClick={handleClick} className="bg-cyan-800 text-white w-full py-2 rounded-lg hover:bg-[#021F2F] transition-all duration-300">
-            {people.length > 0 ? "Clear All Data" : "Show All Data"}
+            {people.length > 0 ? "Clear All" : "Show All"}
           </button>
         </div>
       </div>
